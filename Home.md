@@ -54,7 +54,6 @@ Manager Classes
 ├── CombatManager
 ├── InputManager
 └── WorldManager
----
 ```
 ## 📁 Project Structure
 

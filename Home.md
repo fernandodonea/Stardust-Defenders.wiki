@@ -43,6 +43,7 @@ Entity (Abstract Base Class)
     ├── TankEnemy
     └── Alien 
 ```
+```
 Manager Classes
 ├── WindowManager
 ├── ResourceManager

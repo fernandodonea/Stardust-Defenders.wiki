@@ -46,8 +46,8 @@ Manager Classes
 - **Entity (Abstract Base Class):** Provides common properties (sprite, texture, movement speed) and functions (GetPosition, GetBounds, SetPosition, Move, Render) with a pure virtual Update to be implemented by derived classes.
 - **Player:** Inherits from Entity and implements player-specific attributes (HP, attack cooldown) and functions (Update, UpdateAttack, CanAttack, LoseHp) to manage the player’s state.
 - **Projectile:** Inherits from Entity, defines attributes like m_damage and m_direction, and implements functions such as IsOutOfScreen and Update for projectile behavior.
-- **PlayerBullet:** Inherits from Projectile and specializes bullet behavior for the player, initializing movement speed and damage.
-- **BossBullet:** Inherits from Projectile and is configured for special projectile behavior used by boss enemies.
+- **Bullet:** Inherits from Projectile and specializes bullet behavior for the player, initializing movement speed and damage.
+- **Laser:** Inherits from Projectile and is configured for special projectile behavior used by boss enemies.
 - **Enemy:** Inherits from Entity and contains properties (m_type, HP, damage, points, size) and functions (LoseHp, Update) common to all enemy types.
 - **Asteroid** A subtype of Enemy that represents asteroids in the game, inheriting from Enemy and implementing specific behavior for asteroid movement and collision. The asteroids ca be basic, fast, or tank types, each with different attributes and behaviors.
 - **Alien:** A subtype of Enemy that implements additional functions (Attack, DecideNextMove, MoveToTarget, Update with a laser texture parameter) to perform specialized attacks.

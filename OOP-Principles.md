@@ -1,4 +1,3 @@
-# OOP Principles
 
 ## 1. Abstraction
 

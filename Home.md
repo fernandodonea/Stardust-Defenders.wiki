@@ -30,32 +30,6 @@ Your objective is to survive as long as possible while racking up the highest sc
 | Exit Game   | ESC        |
 
 ---
-## 📦 Class Hierarchy
-```
-Entity (Abstract Base Class)
-├── Player
-├── Projectile (Abstract)
-│   ├── PlayerBullet
-│   └── BossBullet //TODO
-└── Enemy (Abstract)
-    ├── BasicEnemy
-    ├── FastEnemy
-    ├── TankEnemy
-    └── Alien 
-```
-```
-Manager Classes
-├── WindowManager
-├── ResourceManager
-├── GuiManager
-├── PlayerManager
-├── EnemyManager
-├── BulletManager
-├── CombatManager
-├── InputManager
-└── WorldManager
-```
-
 
 ## 📁 Project Structure
 

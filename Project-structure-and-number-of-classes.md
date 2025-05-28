@@ -1,4 +1,3 @@
-# Project Structure and Number of Classes
 
 **Requirement:**  
 - The project should contain 10+ classes.  

@@ -33,7 +33,7 @@ ProjectileManager::~ProjectileManager()
 }
 ```
 
-## 2. Overloading Operator
+## 2. Operator Overloading
 
 **Requirement:**  
 - Overload operators such as "+" and "<<" when their use is natural.
@@ -61,3 +61,31 @@ class Entity
 };
 ```
 In each derived class from `Entity`, the `ToString` method is implemented to provide specific information about the entity.
+
+
+## 3. Function Overloading
+**Requirement:**
+- Overload functions to provide different behaviors based on parameters.
+
+**Implementation:**
+- The `Entity` class has an overloaded methods like `SetPosition` and `Move` to accept either `float` values or `sf::Vector2f` objects.
+
+```cpp
+
+class Entity
+{
+    protected:
+        //...
+    
+    public:
+
+        void SetPosition(const float x, const float y);
+        void SetPosition(const sf::Vector2f pos);
+
+        //...
+    
+        void Move(const float dir_x, const float dir_y);
+        void Move(const sf::Vector2f direction); 
+        //...
+};
+```

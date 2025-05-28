@@ -8,6 +8,17 @@ The project is organized into folders such as `include/entities`, `include/manag
 
 ## Hierarchy of Classes
 ```
+Damageable (Interface)
+├── Player
+└── Enemy
+
+Drawable (Interface)
+└── Entity
+
+Movable (Interface)
+└── Entity
+```
+```
 Entity (Abstract Base Class)
 ├── Player
 ├── Projectile

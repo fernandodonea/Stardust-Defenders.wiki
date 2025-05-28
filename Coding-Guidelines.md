@@ -1,0 +1,18 @@
+
+- Use C++11 features only.
+- Each `.cpp` file should have a corresponding `.h` file.
+- Avoid unused headers and use header guards.
+- Avoid forward declarations.
+- Use namespaces for code organization.
+- Place variables in the smallest possible scope.
+- Do not call virtual methods in constructors.
+- Use `struct` for data-only types, `class` for types with behavior.
+- Use `public` inheritance.
+- Overload operators only when natural and in the same namespace as the type.
+- Class members should be private.
+- Declare members in the order: public > protected > private.
+- Functions should be short and single-purpose.
+- Use snake_case for variables and members (with `m_` prefix for members).
+- Use PascalCase for function names.
+- Private methods start with `_`.
+- Namespace names use PascalCase with underscores.
